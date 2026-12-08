@@ -1,0 +1,18 @@
+
+    FINANCIAL PORTFOLIO REPORT
+
+    Reporting Date: 07 December 2026
+
+    Investor Portfolio Summary
+
+    Total Investment: INR 4500
+    Current Portfolio Value: INR 4950
+    Total Profit: INR 450
+
+    Asset Allocation:
+    ABC Equity: INR 1500
+    XYZ Equity: INR 950
+    FUND1 Mutual Fund: INR 2500
+
+    Report Status: Sample Educational Report
+    

@@ -1,0 +1,447 @@
+12-Day FinTech AI Application & Analytics Interview Preparation Plan
+This plan is tailored to the FinTech job description and your AI Engineer resume. It follows the same practical, day-by-day approach as your 45-day AI Platform preparation.
+Target outcome: Be ready to explain your existing projects confidently, demonstrate financial-data analytics, build a small FinTech AI application, and handle technical and domain-specific interview questions.
+1. What we need to cover
+Your resume already gives you a foundation in Python, Pandas, SQL, Streamlit, Plotly, FastAPI, GPT, RAG, document extraction, and business analytics. Your strongest matching projects are Bakery Sales Intelligence, Retail Operations & Inventory Analytics, LogiDoc AI, and TalentMatch AI. 
+The job description adds some important areas to prepare:
+•	Financial markets, equities, mutual funds, fixed income and portfolio analytics.
+•	Financial statements and financial-document extraction.
+•	Financial market/reference-data APIs.
+•	Claude and GPT integrations.
+•	Local LLMs using Ollama and secure local/on-prem deployment.
+•	Natural-language interfaces for investment data and portfolio reporting. 
+FinTec.docx
+We will build these skills around one capstone project rather than learning each topic in isolation.
+Capstone project: FinSight AI – Financial Portfolio Analytics & Assistant
+ 
+https://dribbble.com/shots/27344116-FinSight-Investment-Dashboard-Portfolio-Management-UI-Design?utm_source=chatgpt.com
+Technology stack
+Python · Pandas · NumPy · SQL · Streamlit · Plotly · FastAPI · GPT/Claude APIs · RAG · Ollama
+Features to implement
+•	Import financial data from CSV and Excel.
+•	Track equities, mutual funds and fixed-income assets.
+•	Calculate portfolio allocation, returns and performance.
+•	Display interactive financial dashboards.
+•	Extract information from financial PDFs.
+•	Ask questions about portfolio data in natural language.
+•	Generate portfolio summaries and reports.
+•	Add secure access, credential management and local deployment.
+2. Twelve-day schedule
+Suggested daily commitment: 3 hours — 60 minutes learning, 90 minutes hands-on coding, 30 minutes interview preparation.
+Day	Main topic	Practical outcome
+1	Python for financial data	Load, clean and analyse financial datasets using Pandas and NumPy
+2	SQL and financial databases	Create portfolio, asset, transaction and price tables; write analytical queries
+3	Financial markets fundamentals	Understand equities, mutual funds, bonds, NAV, returns, risk and asset allocation
+4	Portfolio analytics	Calculate returns, allocation, CAGR, volatility and drawdown
+5	Streamlit + Plotly dashboards	Build an interactive portfolio dashboard
+6	Financial APIs and ETL	Fetch market/reference data, validate it and store historical records
+7	Financial PDF and Excel extraction	Extract financial statements, tables and structured information
+8	GPT, Claude and prompt engineering	Build financial-analysis prompts and structured LLM responses
+9	RAG and natural-language financial assistant	Ask questions over financial documents and portfolio data with source attribution
+10	FastAPI, Ollama and secure local apps	Build APIs, explore local LLM inference, authentication and data protection
+11	FinSight AI integration	Connect dashboard, database, APIs, document extraction and AI assistant
+12	Full mock interview and project presentation	Demonstrate the project and answer technical, financial and scenario-based questions
+3. Detailed daily study plan
+Day 1 — Python for financial data
+Topics
+•	Python lists, dictionaries, functions and exception handling.
+•	Pandas DataFrames and NumPy arrays.
+•	Missing values, duplicate records, date conversion and data types.
+•	Filtering, grouping, sorting and aggregation.
+Hands-on exercise
+Create transactions.csv with:
+</> CSV
+date,asset,symbol,transaction_type,quantity,price
+2026-01-05,Equity,RELIANCE,BUY,10,1250
+2026-01-10,Equity,TCS,BUY,5,3200
+2026-01-15,Equity,RELIANCE,BUY,5,1280
+2026-01-20,Equity,TCS,SELL,2,3300
+Write Python code to:
+1.	Load the CSV.
+2.	Identify missing and duplicate records.
+3.	Calculate transaction values.
+4.	Group transactions by asset and symbol.
+5.	Generate a summary report.
+Interview questions
+•	What is the difference between Pandas and NumPy?
+•	How do you handle missing financial data?
+•	What is the difference between merge(), join() and concat()?
+•	How would you validate a financial dataset before analysis?
+Deliverable: A reusable financial-data cleaning and analysis script.
+Day 2 — SQL and financial databases
+Topics
+•	Database design and relational tables.
+•	Primary keys, foreign keys and indexes.
+•	SELECT, JOIN, GROUP BY, HAVING and subqueries.
+•	SQL aggregation and date-based analysis.
+•	SQLAlchemy integration with Python.
+Hands-on exercise
+Design these tables:
+•	users
+•	portfolios
+•	assets
+•	transactions
+•	market_prices
+•	portfolio_holdings
+Write queries to:
+1.	Retrieve all assets in a portfolio.
+2.	Calculate total investment by asset type.
+3.	Find the top five holdings by current value.
+4.	Calculate monthly transaction totals.
+5.	Compare purchase and current prices.
+Interview questions
+•	What is database normalization?
+•	When would you use an index?
+•	Difference between INNER JOIN and LEFT JOIN?
+•	How would you design a database for multiple investment portfolios?
+•	How do you prevent duplicate transactions?
+Deliverable: Financial portfolio database using SQLite or PostgreSQL.
+Day 3 — Financial markets and investment fundamentals
+Topics
+•	Equity shares and stock exchanges.
+•	Mutual funds, NAV and expense ratios.
+•	Fixed income, bonds, coupon rates and maturity.
+•	Asset allocation and diversification.
+•	Portfolio returns and risk.
+•	Difference between market price and NAV.
+Hands-on exercise
+Create a sample portfolio containing:
+Asset	Investment	Allocation
+Equity	₹4,00,000	40%
+Mutual Funds	₹3,00,000	30%
+Fixed Income	₹2,00,000	20%
+Cash	₹1,00,000	10%
+Calculate the allocation percentages and create a basic portfolio summary.
+Interview questions
+•	What is a mutual fund NAV?
+•	What is the difference between equity and fixed income?
+•	What does asset allocation mean?
+•	Why is diversification important?
+•	What is the difference between absolute return and annualized return?
+Deliverable: A financial-market terminology sheet and sample portfolio dataset.
+Day 4 — Portfolio analytics using Python
+Topics
+•	Initial investment and current valuation.
+•	Absolute and percentage returns.
+•	CAGR.
+•	Weighted portfolio returns.
+•	Volatility and standard deviation.
+•	Maximum drawdown.
+•	Portfolio allocation calculations.
+Hands-on exercise
+Create portfolio_analytics.py with functions:
+</>Python
+def calculate_current_value(quantity, current_price):
+    pass
+
+def calculate_absolute_return(
+    investment, current_value
+):
+    pass
+
+def calculate_return_percentage(
+    investment, current_value
+):
+    pass
+
+def calculate_asset_allocation(
+    asset_values
+):
+    Pass
+
+
+Then implement CAGR, volatility and maximum drawdown using historical price data.
+Interview questions
+•	How do you calculate portfolio returns?
+•	What is CAGR?
+•	What is volatility?
+•	What is maximum drawdown?
+•	Why should portfolio returns be weighted?
+Deliverable: A reusable portfolio analytics engine.
+Day 5 — Streamlit and Plotly financial dashboards
+Topics
+•	Streamlit layout and navigation.
+•	KPI cards and filters.
+•	Plotly line, bar, pie and area charts.
+•	Date-range selection.
+•	Portfolio-level and asset-level views.
+•	Data tables and downloadable reports.
+Hands-on exercise
+Build a dashboard with:
+1.	Total portfolio value.
+2.	Total invested amount.
+3.	Absolute return and percentage return.
+4.	Asset allocation pie chart.
+5.	Historical portfolio performance.
+6.	Asset-wise performance comparison.
+7.	Transaction history.
+8.	Date and asset filters.
+Interview questions
+•	Why would you choose Streamlit over Flask for a dashboard?
+•	How does Plotly differ from Matplotlib?
+•	How would you handle large datasets in Streamlit?
+•	How would you refresh dashboard data?
+•	How would you design a consolidated portfolio view?
+Deliverable: First working version of FinSight AI's dashboard.
+Day 6 — Financial APIs and ETL pipelines
+Topics
+•	REST APIs and JSON.
+•	Python requests and API response handling.
+•	Authentication tokens and environment variables.
+•	Data extraction, transformation and loading.
+•	Historical price storage.
+•	API rate limits, retries and error handling.
+•	Data validation and reconciliation.
+Hands-on exercise
+Create an API integration module:
+</>Python
+def fetch_market_data(symbol):
+    pass
+
+def validate_market_data(data):
+    pass
+
+def transform_market_data(data):
+    pass
+
+def save_market_data(data):
+    pass
+
+
+
+Use a legitimate market-data provider's documentation and a permitted data source. Start with historical/sample data if API access is unavailable.
+Interview questions
+•	What is ETL?
+•	How do you handle an external API failure?
+•	How do you avoid duplicate market records?
+•	What is the difference between real-time and historical market data?
+•	How do you handle API rate limits?
+Deliverable: Market-data ingestion and validation pipeline.
+Day 7 — Financial statements and document intelligence
+Topics
+•	PDF and Excel ingestion.
+•	pdfplumber, pypdf and openpyxl.
+•	Extracting tables and financial metrics.
+•	Financial document parsing.
+•	Data validation and structured JSON.
+•	Handling scanned PDFs and OCR limitations.
+Hands-on exercise
+Build a financial document extractor that reads a sample financial statement and extracts:
+•	Company name
+•	Reporting period
+•	Revenue
+•	Operating expenses
+•	Net profit
+•	Total assets
+•	Total liabilities
+•	Cash flow
+Return structured JSON:
+</>JSON
+{
+  "company": "ABC Limited",
+  "period": "FY2025",
+  "revenue": 1000000,
+  "net_profit": 150000,
+  "total_assets": 2500000,
+  "total_liabilities": 900000
+}
+
+
+Use sample values for testing, not actual company financial claims.
+Interview questions
+•	How do you extract tables from PDFs?
+•	What challenges occur with financial statements?
+•	How do you validate extracted numbers?
+•	What happens when a PDF contains scanned images?
+•	How would you prevent incorrect financial extraction?
+Deliverable: Financial PDF/Excel extraction service.
+Day 8 — GPT, Claude and prompt engineering
+Topics
+•	LLM APIs and model selection.
+•	System and user prompts.
+•	Prompt templates.
+•	Structured JSON responses.
+•	Function/tool calling concepts.
+•	Hallucination prevention.
+•	Token limits, latency and cost.
+•	Comparing GPT and Claude integrations.
+Hands-on exercise
+Build a financial analysis assistant that receives structured portfolio data and returns:
+•	Portfolio summary.
+•	Asset allocation explanation.
+•	Performance observations.
+•	Concentration risks.
+•	Missing-data warnings.
+Example prompt:
+You are a financial data analysis assistant.
+
+Analyse only the portfolio data provided.
+Do not invent market prices or financial metrics.
+Clearly distinguish calculated facts from observations.
+If information is missing, state that it is unavailable.
+
+Return valid JSON containing:
+summary, allocation, performance,
+data_quality_warnings and observations.
+Implement one provider first, then create a provider abstraction that can support GPT and Claude. Do not describe Claude Code as equivalent to integrating the Claude model API.
+Interview questions
+•	What is prompt engineering?
+•	What causes hallucinations?
+•	How do you enforce structured JSON output?
+•	How would you compare GPT and Claude?
+•	How do you manage LLM API keys securely?
+Deliverable: Financial AI analysis service with structured output.
+Day 9 — RAG and natural-language financial assistant
+Topics
+•	RAG architecture.
+•	Document chunking and embeddings.
+•	Vector databases: FAISS and ChromaDB.
+•	Semantic search and top-K retrieval.
+•	Source attribution.
+•	Grounded responses.
+•	Combining SQL data with document retrieval.
+Hands-on exercise
+Allow users to ask questions such as:
+•	What is the total equity allocation?
+•	What was the portfolio's return during the selected period?
+•	What does the uploaded financial statement report as net profit?
+•	Which source document contains this information?
+•	Summarize the uploaded financial reports.
+Use SQL for structured portfolio calculations and RAG for unstructured documents. The LLM should not invent calculated portfolio values.
+Interview questions
+•	What is RAG?
+•	Why are embeddings required?
+•	What is chunk overlap?
+•	How do you reduce hallucinations?
+•	When would you use SQL instead of vector search?
+•	How would you provide source citations?
+Deliverable: FinSight AI natural-language assistant connected to portfolio data and documents.
+Day 10 — FastAPI, Ollama and secure local deployment
+Topics
+•	FastAPI endpoints and Pydantic validation.
+•	Authentication and authorization.
+•	JWT-based access.
+•	Secure environment variables.
+•	Local LLM deployment using Ollama.
+•	Cloud LLM versus local LLM.
+•	Data confidentiality and access controls.
+•	Local deployment considerations.
+Hands-on exercise
+Create endpoints:
+GET  /portfolio
+GET  /portfolio/performance
+GET  /portfolio/allocation
+POST /documents/upload
+POST /ai/analyze
+POST /ai/ask
+GET  /reports/summary
+Also explore:
+•	Installing and running Ollama.
+•	Calling a local model from Python.
+•	Comparing a local model response with a cloud API response.
+•	Restricting portfolio access by authenticated user.
+Interview questions
+•	What is FastAPI?
+•	Why use Pydantic?
+•	What is JWT authentication?
+•	What is the difference between local and cloud LLMs?
+•	How would you keep financial documents confidential?
+•	What security risks exist when sending data to external LLM APIs?
+Deliverable: Secure FastAPI backend and a basic local-LLM experiment.
+Day 11 — FinSight AI end-to-end integration
+Topics
+•	Application architecture.
+•	Connecting Streamlit, FastAPI and SQL.
+•	Integrating ETL, document extraction and RAG.
+•	Error handling and logging.
+•	Automated reporting.
+•	Testing and Git version control.
+•	Local deployment and documentation.
+Hands-on exercise
+Integrate all previous modules into one application.
+FinSight AI — Target architecture
+Streamlit Dashboard
+Portfolio analytics · Reports · AI chat
+FastAPI Backend
+Authentication · Business logic · API endpoints
+SQL Database
+Portfolios · Transactions · Prices
+RAG / Vector DB
+Financial PDFs · Reports · Sources
+Market APIs
+Historical and reference data
+GPT / Claude / Ollama
+Analysis · Q&A · Reporting
+ 
+Testing checklist
+•	Upload CSV and Excel data.
+•	Validate transactions and prices.
+•	Calculate portfolio metrics.
+•	Generate dashboard charts.
+•	Upload a financial PDF.
+•	Ask questions about the PDF.
+•	Ask questions about portfolio data.
+•	Verify source attribution.
+•	Test authentication and access restrictions.
+•	Confirm secrets are not exposed in logs or Git.
+Interview questions
+•	Explain the complete architecture.
+•	How do the components communicate?
+•	How would you scale this application?
+•	How would you handle incorrect market data?
+•	How would you protect confidential client information?
+Deliverable: Integrated FinSight AI application with a GitHub repository and project documentation.
+Day 12 — Final mock interview and assessment
+This day will be structured like an actual technical interview.
+Interview round	Topics	Time
+Round 1	Python, Pandas, NumPy, SQL	25 min
+Round 2	Financial markets and portfolio analytics	20 min
+Round 3	Streamlit, Plotly, APIs and ETL	20 min
+Round 4	GPT, Claude, RAG and prompt engineering	25 min
+Round 5	FastAPI, security, Ollama and architecture	20 min
+Project presentation	FinSight AI architecture and demonstration	10 min
+Final interview questions
+1.	Explain your experience with Python and financial data.
+2.	How would you build an AI application for financial analysis?
+3.	How would you calculate portfolio returns?
+4.	How would you consolidate equity and mutual fund holdings?
+5.	How would you extract financial data from PDF statements?
+6.	How would you connect GPT or Claude with financial datasets?
+7.	How would you build a natural-language investment-data interface?
+8.	How would you implement RAG over financial reports?
+9.	How would you deploy an application locally using Ollama?
+10.	How would you protect confidential financial information?
+Deliverable: A project demonstration, interview scorecard and final revision notes.
+4. Priority matrix: what matters most in the interview
+Skill area	Priority	Your preparation focus
+Python, Pandas, NumPy	High	Strengthen practical coding
+SQL and databases	High	Financial queries and schema design
+Financial analytics	High	Build knowledge from the ground up
+Streamlit and Plotly	High	Build and explain dashboard
+GPT, Claude and prompt engineering	High	Practical LLM integration
+RAG and document extraction	High	Leverage your existing experience
+FastAPI and REST APIs	High	Explain architecture and implement endpoints
+Financial APIs	Medium	Learn integration and validation
+Ollama and local LLMs	Medium	Complete a working experiment
+Investment domain knowledge	Medium	Understand terminology and calculations
+5. What you should have after 12 days
+Final preparation checklist
+Your progress
+0%
+Understand financial markets, mutual funds, equities and fixed income
+Write Python financial-data processing scripts
+Write SQL queries for portfolio analytics
+Calculate portfolio returns, CAGR and volatility
+Build a Streamlit + Plotly portfolio dashboard
+Integrate a market-data API
+Extract financial information from PDFs and Excel
+Integrate GPT or Claude through an LLM API
+Build a RAG-based financial document assistant
+Create FastAPI endpoints and authentication
+Experiment with Ollama and local deployment
+Complete and demonstrate the FinSight AI project
+Prepare answers for all five interview rounds
+0 of 13 completed
+One important interview strategy: Your existing resume already demonstrates AI applications, RAG, document extraction, SQL, dashboards and business analytics. Don't spend most of these 12 days repeating those topics. Spend extra effort on the gaps: financial terminology, portfolio calculations, financial APIs, Claude API integration and Ollama.
+Also, distinguish between what you have already built and what you build during this preparation. Present FinSight AI as a new practical project until it is genuinely implemented and tested.
+Let's begin with Day 1. I'll follow the same detailed format as your 45-day plan: concepts, complete code, VS Code implementation steps, exercises, expected outputs and interview questions.

@@ -1,0 +1,4 @@
+asset,asset_type,quantity,purchase_price,current_price,income,purchase_value,market_value,profit_loss,return_pct,allocation_pct
+ABC Equity,Equity,10,120,150,0,1200,1500,300,25.0,25.0
+Index Fund,Mutual Fund,20,110,125,0,2200,2500,300,13.636363636363635,41.66666666666667
+Sample Bond,Fixed Income,2,1000,1000,60,2000,2000,60,3.0,33.33333333333333

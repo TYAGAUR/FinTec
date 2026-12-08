@@ -1,0 +1,4 @@
+date,symbol,asset_type,quantity,price,amount
+2026-12-01,ABC,Equity,10,150,1500
+2026-12-02,XYZ,Equity,5,190,950
+2026-12-03,FUND1,Mutual Fund,20,125,2500
